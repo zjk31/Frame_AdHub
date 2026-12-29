@@ -1,0 +1,52 @@
+[
+  {
+    "file": "objects-001.zip",
+    "bytes": 46987042,
+    "sha256": "cd6eca586510f127946067aee6e45c924288d303ed4001ae6371993d65974dc2"
+  },
+  {
+    "file": "objects-002.zip",
+    "bytes": 49251735,
+    "sha256": "27a1e0f8c801fc5f3e33efc981cbba8d9d8ad267b9985da2f73bc9798ac532b4"
+  },
+  {
+    "file": "objects-003.zip",
+    "bytes": 17389373,
+    "sha256": "13ecc74a0ca7f62adc7171c447190e7ca84122eafb89404bdf9c643d29fd4c72"
+  },
+  {
+    "file": "objects-004.zip",
+    "bytes": 52926781,
+    "sha256": "79d096251c3e7766a7a1280b785bfc00a90d60d5b57ffac42007ce94391605ca"
+  },
+  {
+    "file": "objects-005.zip",
+    "bytes": 41392290,
+    "sha256": "1000784a3d49c98b73cabf1f55655df6caca5da14479160bb184ad719b71f1a0"
+  },
+  {
+    "file": "objects-006.zip",
+    "bytes": 36978207,
+    "sha256": "35f191b614affbcef678fe9812e3d105711aeac0a071dbb203abb06e964c2b80"
+  },
+  {
+    "file": "objects-007.zip",
+    "bytes": 59787273,
+    "sha256": "69c90a60d9b94ce27228fbbaf528a702934ecf89570d60f29703ccbcf66639bf"
+  },
+  {
+    "file": "objects-008.zip",
+    "bytes": 60740967,
+    "sha256": "a0a1d55b456bae14002482b9fce4e21ca815e5e7beb80c31fbec196be2682312"
+  },
+  {
+    "file": "objects-009.zip",
+    "bytes": 15683844,
+    "sha256": "132735c77ac6edb6ea70079def29a5456cc000a0a3cd5573476e12e775bfdd94"
+  },
+  {
+    "file": "source-index.zip",
+    "bytes": 252626,
+    "sha256": "5ce258dd8eecb5b7387111415262cef4cbba4ae601685e5fbbeac1bf986b7c94"
+  }
+]
