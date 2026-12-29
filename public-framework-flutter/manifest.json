@@ -1,0 +1,12 @@
+[
+  {
+    "file": "objects-001.zip",
+    "bytes": 5854267,
+    "sha256": "a953e75af79e761616ed6f9d148a9ec3bb9c151a4de3ef812feecb3ca2b8ba96"
+  },
+  {
+    "file": "source-index.zip",
+    "bytes": 69998,
+    "sha256": "4f2a9a116720d82e566cdc82103ddfdd330774085adfd7220854907624d7715b"
+  }
+]
